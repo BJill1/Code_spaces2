@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <style>
+   body{
+	font-family: san-serif;
+	text-align: center;
+	margin-top: 100px;
+	}
+   button{
+	padding: 100px20px;
+	background: green;
+	color: white;
+	border: none;
+	font-size: 16px;
+	}
+  </style>
+ </head>
+      <body>
+      <h1> Hello HTML</h1>
+      <p> This is my first webpage </p>
+      <p id = "message"> Click to update text </p>
+      <button onclick = "updatedText()"> Click me </button>
+     <script>
+      function updatedText(){
+			document.getElementById("message").innerText = "Hello from JavaScript!"
+	}
+     </script>      
+
+    </body>
+</html>
